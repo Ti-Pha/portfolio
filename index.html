@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Phawens Louis-Jean - Portfolio Professionnel</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <a href="#" class="logo">Phawens Louis-Jean</a>
+            <ul class="nav-links">
+                <li><a href="#accueil">Accueil</a></li>
+                <li><a href="#apropos">À propos de moi</a></li>
+                <li><a href="#formations">Formations</a></li>
+                <li><a href="#competences">Compétences</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header id="accueil" class="hero-section">
+        <div class="hero-content">
+            <h1>Phawens Louis-Jean</h1>
+            <p class="subtitle">Ingénieur en Informatique, Mastérant en Audit Informatique</p>
+            <p class="description">Ingénieur en informatique spécialisé en systèmes, réseaux et sécurité. Mastérant en Audit Informatique et enseignant universitaire, je transmets mon savoir en informatique tout en restant à jour sur les dernières avancées technologiques: 17.</p>
+            <a href="#contact" class="btn">Me Contacter</a>
+        </div>
+    </header>
+
+    <main>
+        <section id="apropos" class="section">
+            <div class="container">
+                <h2>À propos de moi</h2>
+                <div class="about-flex">
+                    <div class="about-text">
+                        <p>Je suis un professionnel passionné par l'informatique et l'éducation. En tant que coordinateur au sein de l'Organisation des Professionnels pour l'Éducation Numérique (OPENUM), je suis responsable d'une commission de formation sur les outils numériques: 21. De plus, je suis le responsable des relations publiques de l'Observatoire Haitien de la Société de l'Information (OHSI), une organisation qui promeut l'Éducation aux Médias et à l'Information (EMI): 22.</p>
+                        <ul class="contact-list">
+                            <li><i class="fas fa-map-marker-alt"></i> Rue Capitale, Les Cayes, Haiti </li>
+                            <li><i class="fas fa-phone-alt"></i> (+509) 4689-0522 // 4052-4093 </li>
+                            <li><i class="fas fa-envelope"></i> phawenslouisjean9@gmail.com </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="formations" class="section bg-light">
+            <div class="container">
+                <h2>Formations & Certifications</h2>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-content">
+                            <h3>Master en cours en Audit Informatique</h3>
+                            <p class="school">UNITECH-BRH </p>
+                            <span class="date">Mars 2025 - Mai 2026 </span>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-content">
+                            <h3>Diplôme en Sciences Informatiques</h3>
+                            <p class="school">Institut de Technologies Appliquées des Cayes (ITAC) </p>
+                            <span class="date">2020-2023 </span>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-content">
+                            <h3>Formation en DevOps</h3>
+                            <p class="school">ORACLE </p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-content">
+                            <h3>Formation en Développement Mobile avec Flutter</h3>
+                            <p class="school">D-CLIC OIF </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <section id="competences" class="section">
+            <div class="container">
+                <h2>Compétences</h2>
+                <div class="skills-grid">
+                    <div class="skill-item">
+                        <i class="fas fa-laptop-code"></i>
+                        <h3>Programmation</h3>
+                        <p>Développement desktop, web et mobile</p>
+                    </div>
+                    <div class="skill-item">
+                        <i class="fas fa-network-wired"></i>
+                        <h3>Réseaux & Sécurité</h3>
+                        <p>Expertise en CyberOps, routage et commutation.</p>
+                    </div>
+                    <div class="skill-item">
+                        <i class="fas fa-server"></i>
+                        <h3>Systèmes</h3>
+                        <p>Maîtrise de Windows, Linux et de la virtualisation: </p>
+                    </div>
+                    <div class="skill-item">
+                        <i class="fas fa-language"></i>
+                        <h3>Langues</h3>
+                        <p>Français (courant) , Anglais (intermédiaire) et Créole (langue maternelle).</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="section bg-light">
+            <div class="container">
+                <h2>Contact</h2>
+                <p style="text-align: center;">N'hésitez pas à me contacter pour toute opportunité ou question.</p>
+                <form id="contact-form">
+                    <div class="form-group">
+                        <label for="name">Nom</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn">Envoyer</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Phawens Louis-Jean. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
